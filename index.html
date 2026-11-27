@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -625,7 +624,7 @@
   <div class="subtitle">
     <strong>NEXO‑ART</strong> es una agencia digital especializada en crear páginas web y soluciones de e‑commerce diseñadas para aumentar ventas y optimizar la atención al cliente. Transformamos la presencia online de casas de repuestos de motos y automotrices, comercios y empresas, convirtiendo visitantes en clientes reales.
   </div>
-  <div class="date">📅 Viernes, 09 Octubre 2026</div>
+  <div class="date">📅 Sábado, 10 Octubre 2026</div>
 </div>
 
 <div class="leads-counter-bar">
@@ -1140,7 +1139,6 @@ const leads = [
   {ciudad:"Carmelo 🇺🇾", telefono:"+59898181842", fecha:"08/10/2026", servicio:"taller", planSeleccionado:null, skill:false, potential:false},
   {ciudad:"Carmelo 🇺🇾", telefono:"+59845423948", fecha:"08/10/2026", servicio:"taller", planSeleccionado:null, skill:false, potential:false},
   {ciudad:"Carmelo 🇺🇾", telefono:"+59845424843", fecha:"08/10/2026", servicio:"taller", planSeleccionado:null, skill:false, potential:false},
-  // NUEVOS LEADS ENERGÍA RENOVABLE - 09/10/2026
   {ciudad:"Catamarca", telefono:"+5493834063431", fecha:"09/10/2026", servicio:"energia_renovable", planSeleccionado:null, skill:false, potential:false},
   {ciudad:"Tucumán", telefono:"+5493814541219", fecha:"09/10/2026", servicio:"energia_renovable", planSeleccionado:null, skill:false, potential:false},
   {ciudad:"Salta", telefono:"+5493876180389", fecha:"09/10/2026", servicio:"energia_renovable", planSeleccionado:null, skill:false, potential:false},
@@ -1150,7 +1148,13 @@ const leads = [
   {ciudad:"Salta", telefono:"+5493874504718", fecha:"09/10/2026", servicio:"energia_renovable", planSeleccionado:null, skill:false, potential:false},
   {ciudad:"Salta", telefono:"+5493875283485", fecha:"09/10/2026", servicio:"energia_renovable", planSeleccionado:null, skill:false, potential:false},
   {ciudad:"Jujuy", telefono:"+5493884087176", fecha:"09/10/2026", servicio:"energia_renovable", planSeleccionado:null, skill:false, potential:false},
-  {ciudad:"Jujuy", telefono:"+5493885085868", fecha:"09/10/2026", servicio:"energia_renovable", planSeleccionado:null, skill:false, potential:false}
+  {ciudad:"Jujuy", telefono:"+5493885085868", fecha:"09/10/2026", servicio:"energia_renovable", planSeleccionado:null, skill:false, potential:false},
+  // NUEVOS LEADS CORRIENTES (REPUESTOS) - 10/10/2026
+  {ciudad:"Corrientes", telefono:"+5493795599846", fecha:"10/10/2026", servicio:"repuestos", planSeleccionado:null, skill:false, potential:false},
+  {ciudad:"Corrientes", telefono:"+5493795643853", fecha:"10/10/2026", servicio:"repuestos", planSeleccionado:null, skill:false, potential:false},
+  {ciudad:"Corrientes", telefono:"+5493794533991", fecha:"10/10/2026", servicio:"repuestos", planSeleccionado:null, skill:false, potential:false},
+  {ciudad:"Corrientes", telefono:"+5493794451586", fecha:"10/10/2026", servicio:"repuestos", planSeleccionado:null, skill:false, potential:false},
+  {ciudad:"Corrientes", telefono:"+5493794243210", fecha:"10/10/2026", servicio:"repuestos", planSeleccionado:null, skill:false, potential:false}
 ];
 
 // ==================== PRECIOS ====================
@@ -1701,7 +1705,7 @@ function renderTable() {
       <a href="https://wa.me/${item.telefono}?text=${msgNo}" target="_blank" class="reply-btn no" title="Si dice NO INTERESA">🔄 No</a>
     `;
 
-    const isNew = (item.fecha === "09/10/2026" || item.fecha === "08/10/2026" || item.fecha === "07/10/2026" || item.fecha === "06/10/2026" || item.fecha === "05/10/2026" || item.fecha === "04/10/2026" || item.fecha === "03/10/2026" || item.fecha === "02/10/2026" || item.fecha === "01/10/2026" || item.fecha === "30/09/2026" || item.fecha === "29/09/2026" || item.fecha === "28/09/2026" || item.fecha === "27/09/2026" || item.fecha === "26/09/2026" || item.fecha === "25/09/2026" || item.fecha === "24/09/2026" || item.fecha === "23/09/2026" || item.fecha === "22/09/2026" || item.fecha === "21/09/2026" || item.fecha === "20/09/2026" || item.fecha === "19/09/2026" || item.fecha === "18/09/2026");
+    const isNew = (item.fecha === "10/10/2026" || item.fecha === "09/10/2026" || item.fecha === "08/10/2026" || item.fecha === "07/10/2026" || item.fecha === "06/10/2026" || item.fecha === "05/10/2026" || item.fecha === "04/10/2026" || item.fecha === "03/10/2026" || item.fecha === "02/10/2026" || item.fecha === "01/10/2026" || item.fecha === "30/09/2026" || item.fecha === "29/09/2026" || item.fecha === "28/09/2026" || item.fecha === "27/09/2026" || item.fecha === "26/09/2026" || item.fecha === "25/09/2026" || item.fecha === "24/09/2026" || item.fecha === "23/09/2026" || item.fecha === "22/09/2026" || item.fecha === "21/09/2026" || item.fecha === "20/09/2026" || item.fecha === "19/09/2026" || item.fecha === "18/09/2026");
     const dateClass = isNew ? 'date-cell new' : 'date-cell';
 
     let priceDisplay = '<span class="price-display">Sin plan</span>';
